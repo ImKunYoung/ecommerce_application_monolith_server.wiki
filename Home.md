@@ -1,0 +1,1 @@
+Welcome to the ecommerce_application_monolith_server wiki!
